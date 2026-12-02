@@ -96,7 +96,7 @@ coreG <- function(X,
 
     ### Output -----------------------------------------------------------------
     if ( type=='max' ){ #group of units for which t is max
-        return( lgroup[[ which(abs(vt) == max(abs(vt)) )]] ) #
+        return( lgroup[[ which.max(vt) ]] )
     }else if ( type== 'all' ){ #all units
         return(lgroup[[length(lgroup)]])
     }else stop("Invalid value for 'type' argument. Should be one of 'max' or 'all'! ")
