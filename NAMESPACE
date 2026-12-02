@@ -10,25 +10,31 @@ export(findClubs)
 export(mergeClubs)
 export(mergeDivergent)
 export(transition_paths)
-importFrom(grDevices,dev.flush)
-importFrom(grDevices,dev.hold)
-importFrom(grDevices,dev.off)
-importFrom(grDevices,jpeg)
-importFrom(grDevices,n2mfrow)
-importFrom(grDevices,pdf)
-importFrom(grDevices,png)
-importFrom(graphics,abline)
-importFrom(graphics,axis)
-importFrom(graphics,layout)
-importFrom(graphics,legend)
-importFrom(graphics,matplot)
-importFrom(graphics,par)
-importFrom(graphics,plot)
-importFrom(graphics,strheight)
-importFrom(graphics,strwidth)
-importFrom(stats,coef)
-importFrom(stats,lm)
-importFrom(stats,model.matrix)
-importFrom(stats,pnorm)
-importFrom(stats,residuals)
-importFrom(stats,setNames)
+importFrom(grDevices,
+  dev.flush,
+  dev.hold,
+  dev.off,
+  jpeg,
+  n2mfrow,
+  pdf,
+  png
+)
+importFrom(graphics,
+  abline,
+  axis,
+  layout,
+  legend,
+  matplot,
+  par,
+  plot,
+  strheight,
+  strwidth
+)
+importFrom(stats,
+  coef,
+  lm,
+  model.matrix,
+  pnorm,
+  residuals,
+  setNames
+)

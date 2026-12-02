@@ -45,6 +45,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Roberto Sichera \email{rob.sichera@gmail.com} [copyright holder]
   \item Pietro Pizzuto \email{pietro.pizzuto02@unipa.it}
 }
 
