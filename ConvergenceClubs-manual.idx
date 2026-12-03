@@ -1,0 +1,34 @@
+\indexentry{ConvergenceClubs-package@\texttt  {ConvergenceClubs-package}|hyperpage}{2}
+\indexentry{ConvergenceClubs@\texttt  {ConvergenceClubs} \textit  {(\texttt  {ConvergenceClubs-package})}|hyperpage}{2}
+\indexentry{axis\_marks@\texttt  {axis\_marks}|hyperpage}{3}
+\indexentry{$*$ {\textbf  {internal}}!axis\_marks@\texttt  {axis\_marks}|hyperpage}{3}
+\indexentry{club@\texttt  {club}|hyperpage}{3}
+\indexentry{$*$ {\textbf  {internal}}!club@\texttt  {club}|hyperpage}{3}
+\indexentry{computeH@\texttt  {computeH}|hyperpage}{4}
+\indexentry{coreG@\texttt  {coreG}|hyperpage}{6}
+\indexentry{dim.convergence.clubs@\texttt  {dim.convergence.clubs}|hyperpage}{7}
+\indexentry{estimateMod@\texttt  {estimateMod}|hyperpage}{8}
+\indexentry{filteredGDP@\texttt  {filteredGDP}|hyperpage}{9}
+\indexentry{$*$ {\textbf  {datasets}}!filteredGDP@\texttt  {filteredGDP}|hyperpage}{9}
+\indexentry{findClubs@\texttt  {findClubs}|hyperpage}{9}
+\indexentry{mergeClubs@\texttt  {mergeClubs}|hyperxindexformat{\textit}}{11}
+\indexentry{mergeDivergent@\texttt  {mergeDivergent}|hyperxindexformat{\textit}}{11}
+\indexentry{GDP@\texttt  {GDP}|hyperpage}{12}
+\indexentry{$*$ {\textbf  {datasets}}!GDP@\texttt  {GDP}|hyperpage}{12}
+\indexentry{mergeClubs@\texttt  {mergeClubs}|hyperpage}{13}
+\indexentry{findClubs@\texttt  {findClubs}|hyperxindexformat{\textit}}{14}
+\indexentry{mergeDivergent@\texttt  {mergeDivergent}|hyperxindexformat{\textit}}{14}
+\indexentry{mergeDivergent@\texttt  {mergeDivergent}|hyperpage}{15}
+\indexentry{mergeClubs@\texttt  {mergeClubs}|hyperxindexformat{\textit}}{16}
+\indexentry{plot.convergence.clubs@\texttt  {plot.convergence.clubs}|hyperpage}{16}
+\indexentry{print.convergence.clubs@\texttt  {print.convergence.clubs}|hyperpage}{20}
+\indexentry{print\_table@\texttt  {print\_table}|hyperpage}{20}
+\indexentry{$*$ {\textbf  {internal}}!print\_table@\texttt  {print\_table}|hyperpage}{20}
+\indexentry{ps\_andrews\_hac@\texttt  {ps\_andrews\_hac}|hyperpage}{21}
+\indexentry{$*$ {\textbf  {internal}}!ps\_andrews\_hac@\texttt  {ps\_andrews\_hac}|hyperpage}{21}
+\indexentry{summary.convergence.clubs@\texttt  {summary.convergence.clubs}|hyperpage}{21}
+\indexentry{transition\_paths@\texttt  {transition\_paths}|hyperpage}{22}
+\indexentry{mergeClubs@\texttt  {mergeClubs}|hyperxindexformat{\textit}}{22}
+\indexentry{findClubs@\texttt  {findClubs}|hyperxindexformat{\textit}}{22}
+\indexentry{mergeClubs@\texttt  {mergeClubs}|hyperxindexformat{\textit}}{22}
+\indexentry{plot.convergence.clubs@\texttt  {plot.convergence.clubs}|hyperxindexformat{\textit}}{22}
